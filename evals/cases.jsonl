@@ -1,0 +1,3 @@
+{"name":"冲分建议","query_type":"friend_code","identifier":"123456789000000","target":"冲分","expect":"输出推荐曲目和下一周练习计划"}
+{"name":"QQ 查询","query_type":"qq","identifier":"123456789","target":"补短板","expect":"能先解析玩家再分析成绩"}
+{"name":"非法输入","query_type":"qq","identifier":"abc","target":"冲分","expect":"返回 invalid_identifier，不调用外部 API"}

@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+frontend/dist/
+
+# Maimai AI Tracker local logs
+logs/*.jsonl
+!logs/.gitkeep
